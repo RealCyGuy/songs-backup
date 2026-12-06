@@ -29,7 +29,7 @@
             "kind": "youtube#video",
             "videoId": "k4FF7x8vnZg"
         },
-        "videoOwnerChannelTitle": "\u79fb\u690d\u76f8\u8ac7\u6240",
+        "videoOwnerChannelTitle": "\u79fb\u690d\u306e\u7a93\u53e3",
         "videoOwnerChannelId": "UC0XJ0f_Wa11Nk9V5Yno0qHg"
     },
     "contentDetails": {
@@ -44,12 +44,12 @@
         "projection": "rectangular"
     },
     "status": {
-        "privacyStatus": "public"
+        "privacyStatus": "unlisted"
     },
     "statistics": {
-        "viewCount": "9887257",
+        "viewCount": "9887481",
         "likeCount": "287050",
         "favoriteCount": "0",
-        "commentCount": "13110"
+        "commentCount": "13109"
     }
 }
