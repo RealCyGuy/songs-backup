@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "TZAukN4oqsM"
         },
-        "videoOwnerChannelTitle": "LEE CHAEYEON - Topic",
+        "videoOwnerChannelTitle": "LEE CHAE YEON - Topic",
         "videoOwnerChannelId": "UCAAUjXlrYZSOX5xGeahfQyw"
     },
     "contentDetails": {
@@ -311,7 +311,7 @@
     },
     "statistics": {
         "viewCount": "59944960",
-        "likeCount": "166572",
+        "likeCount": "166569",
         "favoriteCount": "0",
         "commentCount": "323"
     }
