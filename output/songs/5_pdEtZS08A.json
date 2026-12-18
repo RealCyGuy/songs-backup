@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "5_pdEtZS08A"
         },
-        "videoOwnerChannelTitle": "sayuri - Topic",
+        "videoOwnerChannelTitle": "SAYURI - Topic",
         "videoOwnerChannelId": "UCj-s48Irk1pcgnqvYIh4Xuw"
     },
     "contentDetails": {
@@ -183,8 +183,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1807228",
-        "likeCount": "26310",
+        "viewCount": "1807495",
+        "likeCount": "26315",
         "favoriteCount": "0",
         "commentCount": "859"
     }
