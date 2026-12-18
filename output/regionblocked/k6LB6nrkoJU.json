@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "k6LB6nrkoJU"
         },
-        "videoOwnerChannelTitle": "deadman - Topic",
+        "videoOwnerChannelTitle": "deadman \u6b7b\u4eba - Topic",
         "videoOwnerChannelId": "UCXTCA5vVCYQH_wRYMpyzedA"
     },
     "contentDetails": {
@@ -311,8 +311,8 @@
     },
     "statistics": {
         "viewCount": "50738599",
-        "likeCount": "1094604",
+        "likeCount": "1094597",
         "favoriteCount": "0",
-        "commentCount": "16146"
+        "commentCount": "16148"
     }
 }
