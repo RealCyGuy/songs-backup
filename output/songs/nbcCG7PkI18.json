@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "nbcCG7PkI18"
         },
-        "videoOwnerChannelTitle": "WALK THE MOON",
+        "videoOwnerChannelTitle": "WalkTheMoonVEVO",
         "videoOwnerChannelId": "UC33W-ccS1iDKLxlI5WOPknA"
     },
     "contentDetails": {
@@ -310,7 +310,7 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "30649693",
+        "viewCount": "30649847",
         "likeCount": "148737",
         "favoriteCount": "0",
         "commentCount": "3961"

@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "dlFA0Zq1k2A"
         },
-        "videoOwnerChannelTitle": "KANA-BOON Official YouTube Channel",
+        "videoOwnerChannelTitle": "KANABOONVEVO",
         "videoOwnerChannelId": "UC5UQaWSW7AizXnW8xrYL-vw"
     },
     "contentDetails": {
@@ -309,9 +309,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "371656483",
-        "likeCount": "3587577",
+        "viewCount": "371674821",
+        "likeCount": "3587654",
         "favoriteCount": "0",
-        "commentCount": "140060"
+        "commentCount": "140066"
     }
 }

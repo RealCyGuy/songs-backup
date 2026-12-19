@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "uxpDa-c-4Mc"
         },
-        "videoOwnerChannelTitle": "Drake",
+        "videoOwnerChannelTitle": "DrakeVEVO",
         "videoOwnerChannelId": "UCQznUf1SjfDqx65hX3zRDiA"
     },
     "contentDetails": {
@@ -305,9 +305,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "2172637904",
-        "likeCount": "11674881",
+        "viewCount": "2172687320",
+        "likeCount": "11675103",
         "favoriteCount": "0",
-        "commentCount": "461821"
+        "commentCount": "461832"
     }
 }

@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "HanhcnAVZJo"
         },
-        "videoOwnerChannelTitle": "Tate McRae",
+        "videoOwnerChannelTitle": "TateMcRaeVEVO",
         "videoOwnerChannelId": "UC-yW8iz7ICKv_bhuxLtcJaw"
     },
     "contentDetails": {
@@ -309,8 +309,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "2193037",
-        "likeCount": "29865",
+        "viewCount": "2193194",
+        "likeCount": "29867",
         "favoriteCount": "0",
         "commentCount": "547"
     }

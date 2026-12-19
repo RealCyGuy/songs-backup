@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "GxBSyx85Kp8"
         },
-        "videoOwnerChannelTitle": "Usher",
+        "videoOwnerChannelTitle": "UsherVEVO",
         "videoOwnerChannelId": "UCU8hEdjK8u27TM7KA8JVIEw"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1316686620",
-        "likeCount": "7540769",
+        "viewCount": "1316776240",
+        "likeCount": "7541075",
         "favoriteCount": "0",
-        "commentCount": "137221"
+        "commentCount": "137224"
     }
 }

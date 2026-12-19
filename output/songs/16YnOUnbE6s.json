@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "16YnOUnbE6s"
         },
-        "videoOwnerChannelTitle": "Arizona Zervas",
+        "videoOwnerChannelTitle": "ArizonaZervasVEVO",
         "videoOwnerChannelId": "UCgJqsU9aNmdusbxbeWVSt5g"
     },
     "contentDetails": {
@@ -310,8 +310,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "287500762",
-        "likeCount": "2952481",
+        "viewCount": "287508096",
+        "likeCount": "2952526",
         "favoriteCount": "0",
         "commentCount": "73389"
     }
