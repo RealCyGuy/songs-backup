@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "BS46C2z5lVE"
         },
-        "videoOwnerChannelTitle": "Route94VEVO",
+        "videoOwnerChannelTitle": "Route 94",
         "videoOwnerChannelId": "UCpxIda0NpzcxtEf-ehFoXUg"
     },
     "contentDetails": {
@@ -57,9 +57,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "639140576",
-        "likeCount": "2460462",
+        "viewCount": "639171010",
+        "likeCount": "2460547",
         "favoriteCount": "0",
-        "commentCount": "26771"
+        "commentCount": "26772"
     }
 }

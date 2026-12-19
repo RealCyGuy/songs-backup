@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "qDc_5zpBj7s"
         },
-        "videoOwnerChannelTitle": "MeghanTrainorVEVO",
+        "videoOwnerChannelTitle": "Meghan Trainor",
         "videoOwnerChannelId": "UCf3cbfAXgPFL6OywH7JwOzA"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "604837142",
-        "likeCount": "2631714",
+        "viewCount": "604838070",
+        "likeCount": "2631726",
         "favoriteCount": "0",
-        "commentCount": "131893"
+        "commentCount": "131894"
     }
 }

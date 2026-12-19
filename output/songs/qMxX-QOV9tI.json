@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "qMxX-QOV9tI"
         },
-        "videoOwnerChannelTitle": "JessieJVEVO",
+        "videoOwnerChannelTitle": "Jessie J",
         "videoOwnerChannelId": "UCGej5zp_KWZ-b_1w4Rq2hyA"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1050904920",
-        "likeCount": "5119931",
+        "viewCount": "1050916167",
+        "likeCount": "5120024",
         "favoriteCount": "0",
-        "commentCount": "228435"
+        "commentCount": "228432"
     }
 }

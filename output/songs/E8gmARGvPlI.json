@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "E8gmARGvPlI"
         },
-        "videoOwnerChannelTitle": "WhamVEVO",
+        "videoOwnerChannelTitle": "WHAM!",
         "videoOwnerChannelId": "UCm1QnxCbcLB8fQwoTDk39iQ"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1191524260",
-        "likeCount": "6391170",
+        "viewCount": "1191921070",
+        "likeCount": "6392945",
         "favoriteCount": "0",
-        "commentCount": "352759"
+        "commentCount": "352841"
     }
 }

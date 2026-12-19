@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "Xn676-fLq7I"
         },
-        "videoOwnerChannelTitle": "kellyclarksonVEVO",
+        "videoOwnerChannelTitle": "Kelly Clarkson",
         "videoOwnerChannelId": "UC6QdZ-5j9t_836_xJPAaRSw"
     },
     "contentDetails": {
@@ -306,9 +306,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "574931752",
-        "likeCount": "3071528",
+        "viewCount": "574940251",
+        "likeCount": "3071584",
         "favoriteCount": "0",
-        "commentCount": "100611"
+        "commentCount": "100616"
     }
 }

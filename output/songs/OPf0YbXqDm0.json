@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "OPf0YbXqDm0"
         },
-        "videoOwnerChannelTitle": "MarkRonsonVEVO",
+        "videoOwnerChannelTitle": "Mark Ronson",
         "videoOwnerChannelId": "UCmfFGTSsfJVu6CGvL8r75qg"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "5965402791",
-        "likeCount": "23671684",
+        "viewCount": "5965518836",
+        "likeCount": "23672037",
         "favoriteCount": "0",
-        "commentCount": "654888"
+        "commentCount": "654891"
     }
 }

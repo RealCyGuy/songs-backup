@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "qP-7GNoDJ5c"
         },
-        "videoOwnerChannelTitle": "NathanEvansVEVO",
+        "videoOwnerChannelTitle": "NathanEvanss",
         "videoOwnerChannelId": "UCXoDFSOVqpK5FMnFOH9p6tA"
     },
     "contentDetails": {
@@ -307,9 +307,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "521544613",
-        "likeCount": "6150691",
+        "viewCount": "521573676",
+        "likeCount": "6150869",
         "favoriteCount": "0",
-        "commentCount": "155685"
+        "commentCount": "155692"
     }
 }

@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "gNi_6U5Pm_o"
         },
-        "videoOwnerChannelTitle": "OliviaRodrigoVEVO",
+        "videoOwnerChannelTitle": "Olivia Rodrigo",
         "videoOwnerChannelId": "UCxE5jEls-T0QtlTHT8lI1lw"
     },
     "contentDetails": {
@@ -307,9 +307,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "542853753",
-        "likeCount": "7451854",
+        "viewCount": "542860948",
+        "likeCount": "7451902",
         "favoriteCount": "0",
-        "commentCount": "245384"
+        "commentCount": "245383"
     }
 }
