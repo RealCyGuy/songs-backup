@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "Mpv1Y31zjKY"
         },
-        "videoOwnerChannelTitle": "Hag - Topic",
+        "videoOwnerChannelTitle": "HAG - Topic",
         "videoOwnerChannelId": "UCsZe6WFbxwaUw-oqo3GBUGA"
     },
     "contentDetails": {
@@ -306,7 +306,7 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "639085",
+        "viewCount": "639129",
         "likeCount": "5403",
         "favoriteCount": "0",
         "commentCount": "63"
