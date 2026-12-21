@@ -49,7 +49,7 @@
         "dimension": "2d",
         "definition": "hd",
         "caption": "false",
-        "licensedContent": true,
+        "licensedContent": false,
         "contentRating": {},
         "projection": "rectangular"
     },
@@ -57,7 +57,7 @@
         "privacyStatus": "unlisted"
     },
     "statistics": {
-        "viewCount": "26415",
+        "viewCount": "26416",
         "likeCount": "1429",
         "favoriteCount": "0",
         "commentCount": "169"
