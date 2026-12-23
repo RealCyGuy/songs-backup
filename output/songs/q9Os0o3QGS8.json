@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "q9Os0o3QGS8"
         },
-        "videoOwnerChannelTitle": "Sunwoojunga - Topic",
+        "videoOwnerChannelTitle": "sunwoojunga - Topic",
         "videoOwnerChannelId": "UCP66nhY0Nk12HQOPTUlvrpA"
     },
     "contentDetails": {
@@ -308,7 +308,7 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "7311555",
+        "viewCount": "7311947",
         "likeCount": "46158",
         "favoriteCount": "0",
         "commentCount": "268"

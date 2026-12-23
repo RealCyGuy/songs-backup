@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "p1Hz_7hUZi0"
         },
-        "videoOwnerChannelTitle": "jung jaeil - Topic",
+        "videoOwnerChannelTitle": "Jung Jaeil - Topic",
         "videoOwnerChannelId": "UCfBzleDo7JputyDuN_RmUjg"
     },
     "contentDetails": {
@@ -183,8 +183,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1472915",
-        "likeCount": "17721",
+        "viewCount": "1473104",
+        "likeCount": "17723",
         "favoriteCount": "0",
         "commentCount": "778"
     }
