@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "2Y6Nne8RvaA"
         },
-        "videoOwnerChannelTitle": "Kungs",
+        "videoOwnerChannelTitle": "KungsVEVO",
         "videoOwnerChannelId": "UCcsGmYitOT9kpZA6wPHXpGQ"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "574326851",
-        "likeCount": "3559614",
+        "viewCount": "574339582",
+        "likeCount": "3559649",
         "favoriteCount": "0",
-        "commentCount": "93068"
+        "commentCount": "93067"
     }
 }

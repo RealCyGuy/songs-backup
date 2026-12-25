@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "AXnqkVTFUqY"
         },
-        "videoOwnerChannelTitle": "Jon Bellion",
+        "videoOwnerChannelTitle": "JonBellionVEVO",
         "videoOwnerChannelId": "UCM8r8bIG7xKRGDEd7oSyxPQ"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "245646022",
-        "likeCount": "2821948",
+        "viewCount": "245649665",
+        "likeCount": "2821961",
         "favoriteCount": "0",
-        "commentCount": "95025"
+        "commentCount": "95024"
     }
 }

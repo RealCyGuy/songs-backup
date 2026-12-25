@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "ktvTqknDobU"
         },
-        "videoOwnerChannelTitle": "ImagineDragons",
+        "videoOwnerChannelTitle": "ImagineDragonsVEVO",
         "videoOwnerChannelId": "UCpx_k19S2vUutWUUM9qmXEg"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1579793617",
-        "likeCount": "9944995",
+        "viewCount": "1579814133",
+        "likeCount": "9944979",
         "favoriteCount": "0",
-        "commentCount": "349698"
+        "commentCount": "349699"
     }
 }

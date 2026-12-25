@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "wXhTHyIgQ_U"
         },
-        "videoOwnerChannelTitle": "Post Malone",
+        "videoOwnerChannelTitle": "PostMaloneVEVO",
         "videoOwnerChannelId": "UCOhtMAg7xh8wv_wUHMgFc-Q"
     },
     "contentDetails": {
@@ -307,9 +307,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "838024475",
-        "likeCount": "5898577",
+        "viewCount": "838080902",
+        "likeCount": "5898656",
         "favoriteCount": "0",
-        "commentCount": "133346"
+        "commentCount": "133348"
     }
 }

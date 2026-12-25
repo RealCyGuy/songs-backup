@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "M3mJkSqZbX4"
         },
-        "videoOwnerChannelTitle": "Zedd",
+        "videoOwnerChannelTitle": "ZEDDVEVO",
         "videoOwnerChannelId": "UCFzm6oAGFmmZfkrzQ5wATSQ"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "162495106",
-        "likeCount": "1254653",
+        "viewCount": "162501972",
+        "likeCount": "1254656",
         "favoriteCount": "0",
-        "commentCount": "30296"
+        "commentCount": "30297"
     }
 }

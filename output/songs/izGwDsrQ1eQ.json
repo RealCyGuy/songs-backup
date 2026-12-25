@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "izGwDsrQ1eQ"
         },
-        "videoOwnerChannelTitle": "George Michael",
+        "videoOwnerChannelTitle": "georgemichaelVEVO",
         "videoOwnerChannelId": "UC7X_qC_rgc3s04Aw1t5DSHg"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1646706724",
-        "likeCount": "10294513",
+        "viewCount": "1646899632",
+        "likeCount": "10295048",
         "favoriteCount": "0",
-        "commentCount": "352223"
+        "commentCount": "352236"
     }
 }

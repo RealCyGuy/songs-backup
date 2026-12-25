@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "SlPhMPnQ58k"
         },
-        "videoOwnerChannelTitle": "Maroon 5",
+        "videoOwnerChannelTitle": "Maroon5VEVO",
         "videoOwnerChannelId": "UCN1hnUccO4FD5WfM7ithXaw"
     },
     "contentDetails": {
@@ -307,9 +307,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1288783156",
-        "likeCount": "10502112",
+        "viewCount": "1288841648",
+        "likeCount": "10502178",
         "favoriteCount": "0",
-        "commentCount": "308046"
+        "commentCount": "308049"
     }
 }

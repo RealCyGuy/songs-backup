@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "lY2yjAdbvdQ"
         },
-        "videoOwnerChannelTitle": "Shawn Mendes",
+        "videoOwnerChannelTitle": "ShawnMendesVEVO",
         "videoOwnerChannelId": "UC4-TgOSMJHn-LtY4zCzbQhw"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "2896720765",
-        "likeCount": "12875333",
+        "viewCount": "2896899518",
+        "likeCount": "12875576",
         "favoriteCount": "0",
-        "commentCount": "302653"
+        "commentCount": "302661"
     }
 }

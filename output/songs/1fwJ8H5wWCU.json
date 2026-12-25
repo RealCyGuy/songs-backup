@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "1fwJ8H5wWCU"
         },
-        "videoOwnerChannelTitle": "Em Beihold",
+        "videoOwnerChannelTitle": "EmBeiholdVEVO",
         "videoOwnerChannelId": "UCECPBL7TOzGe8elds-d0mXQ"
     },
     "contentDetails": {
@@ -307,9 +307,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "65230067",
-        "likeCount": "968813",
+        "viewCount": "65234174",
+        "likeCount": "968822",
         "favoriteCount": "0",
-        "commentCount": "20116"
+        "commentCount": "20117"
     }
 }

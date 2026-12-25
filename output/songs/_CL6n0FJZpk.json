@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "_CL6n0FJZpk"
         },
-        "videoOwnerChannelTitle": "Dr. Dre",
+        "videoOwnerChannelTitle": "DrDreVEVO",
         "videoOwnerChannelId": "UCx4Lxn5CzeG99X01__YsJpw"
     },
     "contentDetails": {
@@ -307,9 +307,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1785771665",
-        "likeCount": "12782628",
+        "viewCount": "1785904548",
+        "likeCount": "12782897",
         "favoriteCount": "0",
-        "commentCount": "361418"
+        "commentCount": "361428"
     }
 }

@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "sPPsOmQh76A"
         },
-        "videoOwnerChannelTitle": "Halsey",
+        "videoOwnerChannelTitle": "HalseyVEVO",
         "videoOwnerChannelId": "UCm3FgJ2Hqm7tb70T-GfwXVA"
     },
     "contentDetails": {
@@ -302,9 +302,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "40408262",
-        "likeCount": "530981",
+        "viewCount": "40409055",
+        "likeCount": "530984",
         "favoriteCount": "0",
-        "commentCount": "18491"
+        "commentCount": "18493"
     }
 }
