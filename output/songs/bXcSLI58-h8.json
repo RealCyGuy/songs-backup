@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "bXcSLI58-h8"
         },
-        "videoOwnerChannelTitle": "LilNasXVEVO",
+        "videoOwnerChannelTitle": "Lil Nas X",
         "videoOwnerChannelId": "UCtTfSyci2urfwXXu_eRpNRA"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "513706446",
-        "likeCount": "7492381",
+        "viewCount": "513717708",
+        "likeCount": "7492258",
         "favoriteCount": "0",
-        "commentCount": "321304"
+        "commentCount": "321300"
     }
 }

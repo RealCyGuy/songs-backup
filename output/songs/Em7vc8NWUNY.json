@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "Em7vc8NWUNY"
         },
-        "videoOwnerChannelTitle": "AlessiaCaraVEVO",
+        "videoOwnerChannelTitle": "Alessia Cara",
         "videoOwnerChannelId": "UC1EwyHfJHEKnA7kKfcGhlIw"
     },
     "contentDetails": {
@@ -310,8 +310,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "212997432",
-        "likeCount": "1696093",
+        "viewCount": "213000105",
+        "likeCount": "1696069",
         "favoriteCount": "0",
         "commentCount": "34837"
     }

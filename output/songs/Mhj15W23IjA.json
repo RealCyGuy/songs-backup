@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "Mhj15W23IjA"
         },
-        "videoOwnerChannelTitle": "JamesAVEVO",
+        "videoOwnerChannelTitle": "James Arthur",
         "videoOwnerChannelId": "UCnPjVVu__eOVZnAnjBiGhKA"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "485726061",
-        "likeCount": "3782767",
+        "viewCount": "485745081",
+        "likeCount": "3782737",
         "favoriteCount": "0",
-        "commentCount": "78181"
+        "commentCount": "78180"
     }
 }

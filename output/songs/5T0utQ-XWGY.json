@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "5T0utQ-XWGY"
         },
-        "videoOwnerChannelTitle": "FergieVEVO",
+        "videoOwnerChannelTitle": "Fergie",
         "videoOwnerChannelId": "UCCJ_1t1xHtks-cv1IU6EAWw"
     },
     "contentDetails": {
@@ -307,8 +307,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "320275807",
-        "likeCount": "1852805",
+        "viewCount": "320293979",
+        "likeCount": "1852828",
         "favoriteCount": "0",
         "commentCount": "68541"
     }

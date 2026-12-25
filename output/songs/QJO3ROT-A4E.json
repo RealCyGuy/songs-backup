@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "QJO3ROT-A4E"
         },
-        "videoOwnerChannelTitle": "OneDirectionVEVO",
+        "videoOwnerChannelTitle": "One Direction",
         "videoOwnerChannelId": "UCbW18JZRgko_mOGm5er8Yzg"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1758053643",
-        "likeCount": "12994021",
+        "viewCount": "1758129325",
+        "likeCount": "12993749",
         "favoriteCount": "0",
-        "commentCount": "1203521"
+        "commentCount": "1203498"
     }
 }

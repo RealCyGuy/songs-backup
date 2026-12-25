@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "Y66j_BUCBMY"
         },
-        "videoOwnerChannelTitle": "AmericanAuthorsVEVO",
+        "videoOwnerChannelTitle": "American Authors",
         "videoOwnerChannelId": "UC67f6whPY0ZzudUZaY2AymA"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "308946614",
-        "likeCount": "2780041",
+        "viewCount": "308955768",
+        "likeCount": "2780015",
         "favoriteCount": "0",
-        "commentCount": "78201"
+        "commentCount": "78206"
     }
 }

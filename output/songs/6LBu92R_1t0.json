@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "6LBu92R_1t0"
         },
-        "videoOwnerChannelTitle": "AJRVEVO",
+        "videoOwnerChannelTitle": "AJR",
         "videoOwnerChannelId": "UCiZvzw95lDSB7Fz6Hg7cqWw"
     },
     "contentDetails": {
@@ -305,9 +305,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "11551801",
-        "likeCount": "166175",
+        "viewCount": "11552295",
+        "likeCount": "166178",
         "favoriteCount": "0",
-        "commentCount": "8010"
+        "commentCount": "8009"
     }
 }

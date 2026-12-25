@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "M_o6axAseak"
         },
-        "videoOwnerChannelTitle": "AloeBlaccVEVO",
+        "videoOwnerChannelTitle": "Aloe Blacc",
         "videoOwnerChannelId": "UCcFKiA_8CSzamBPw3dPNRbQ"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "34976402",
-        "likeCount": "449447",
+        "viewCount": "34976904",
+        "likeCount": "449450",
         "favoriteCount": "0",
-        "commentCount": "13879"
+        "commentCount": "13880"
     }
 }
