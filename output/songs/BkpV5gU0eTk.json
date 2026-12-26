@@ -39,8 +39,8 @@
             "kind": "youtube#video",
             "videoId": "BkpV5gU0eTk"
         },
-        "videoOwnerChannelTitle": "Hans Zimmer - Topic",
-        "videoOwnerChannelId": "UCfCNL5oajlQBAlyjWv1ChVw"
+        "videoOwnerChannelTitle": "Release - Topic",
+        "videoOwnerChannelId": "UCAAc36jGh6hnkCZQULx4ShA"
     },
     "contentDetails": {
         "videoId": "BkpV5gU0eTk",
@@ -184,7 +184,7 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "349386",
+        "viewCount": "349405",
         "likeCount": "10706",
         "favoriteCount": "0",
         "commentCount": "661"
