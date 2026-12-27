@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "ZHwVBirqD2s"
         },
-        "videoOwnerChannelTitle": "Elton John",
+        "videoOwnerChannelTitle": "EltonJohnVEVO",
         "videoOwnerChannelId": "UCI8Ry7NdFNLel-S8dWU7mDA"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "306906308",
-        "likeCount": "2902043",
+        "viewCount": "306946721",
+        "likeCount": "2902236",
         "favoriteCount": "0",
-        "commentCount": "58437"
+        "commentCount": "58439"
     }
 }

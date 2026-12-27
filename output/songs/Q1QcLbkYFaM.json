@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "Q1QcLbkYFaM"
         },
-        "videoOwnerChannelTitle": "BoyWithUke",
+        "videoOwnerChannelTitle": "BoyWithUkeVEVO",
         "videoOwnerChannelId": "UCcUcckay9ZVzIZ92kEqz5Yw"
     },
     "contentDetails": {
@@ -305,8 +305,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "65009142",
-        "likeCount": "875036",
+        "viewCount": "65011075",
+        "likeCount": "875041",
         "favoriteCount": "0",
         "commentCount": "23945"
     }

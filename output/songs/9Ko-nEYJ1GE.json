@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "9Ko-nEYJ1GE"
         },
-        "videoOwnerChannelTitle": "Doja Cat",
+        "videoOwnerChannelTitle": "dojacatVEVO",
         "videoOwnerChannelId": "UCpTaAz_BxtkUB1qc8JTU_7g"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "118558833",
-        "likeCount": "1819735",
+        "viewCount": "118566392",
+        "likeCount": "1819765",
         "favoriteCount": "0",
-        "commentCount": "49751"
+        "commentCount": "49754"
     }
 }

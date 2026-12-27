@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "3MteSlpxCpo"
         },
-        "videoOwnerChannelTitle": "Pentatonix",
+        "videoOwnerChannelTitle": "PentatonixVEVO",
         "videoOwnerChannelId": "UCIE6_c6qPrHzuVRssQ5B0lQ"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "387798479",
-        "likeCount": "3663283",
+        "viewCount": "387803502",
+        "likeCount": "3663299",
         "favoriteCount": "0",
-        "commentCount": "192869"
+        "commentCount": "192866"
     }
 }

@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "mRD0-GxqHVo"
         },
-        "videoOwnerChannelTitle": "Glass Animals",
+        "videoOwnerChannelTitle": "GlassAnimalsVEVO",
         "videoOwnerChannelId": "UCOMLtULLvoymORim06O1vaw"
     },
     "contentDetails": {
@@ -307,9 +307,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "996318423",
-        "likeCount": "10200020",
+        "viewCount": "996396238",
+        "likeCount": "10200269",
         "favoriteCount": "0",
-        "commentCount": "235153"
+        "commentCount": "235164"
     }
 }

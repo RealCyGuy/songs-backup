@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "GrAchTdepsU"
         },
-        "videoOwnerChannelTitle": "24kGoldn",
+        "videoOwnerChannelTitle": "24KGoldnVEVO",
         "videoOwnerChannelId": "UC6YyYm5LWzar8Isrqs2eXzQ"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "579883999",
-        "likeCount": "8075630",
+        "viewCount": "579906424",
+        "likeCount": "8075749",
         "favoriteCount": "0",
-        "commentCount": "162336"
+        "commentCount": "162343"
     }
 }

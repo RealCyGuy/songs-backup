@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "McEoTIqoRKk"
         },
-        "videoOwnerChannelTitle": "Calvin Harris",
+        "videoOwnerChannelTitle": "CalvinHarrisVEVO",
         "videoOwnerChannelId": "UCaHNFIob5Ixv74f5on3lvIw"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "139673257",
-        "likeCount": "792936",
+        "viewCount": "139674023",
+        "likeCount": "792934",
         "favoriteCount": "0",
-        "commentCount": "20958"
+        "commentCount": "20959"
     }
 }

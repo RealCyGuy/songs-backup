@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "EEhZAHZQyf4"
         },
-        "videoOwnerChannelTitle": "Ariana Grande",
+        "videoOwnerChannelTitle": "ArianaGrandeVevo",
         "videoOwnerChannelId": "UC0VOyT2OCBKdQhF3BAbZ-1g"
     },
     "contentDetails": {
@@ -307,9 +307,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "475983297",
-        "likeCount": "2749234",
+        "viewCount": "476033852",
+        "likeCount": "2749310",
         "favoriteCount": "0",
-        "commentCount": "52413"
+        "commentCount": "52437"
     }
 }

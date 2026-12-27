@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "XXYlFuWEuKI"
         },
-        "videoOwnerChannelTitle": "The Weeknd",
+        "videoOwnerChannelTitle": "TheWeekndVEVO",
         "videoOwnerChannelId": "UCF_fDSgPpBQuh1MsUTgIARQ"
     },
     "contentDetails": {
@@ -307,9 +307,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "2366473167",
-        "likeCount": "11222231",
+        "viewCount": "2366790419",
+        "likeCount": "11222610",
         "favoriteCount": "0",
-        "commentCount": "336858"
+        "commentCount": "336859"
     }
 }

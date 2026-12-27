@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "fNFzfwLM72c"
         },
-        "videoOwnerChannelTitle": "beegees",
+        "videoOwnerChannelTitle": "BeeGeesVEVO",
         "videoOwnerChannelId": "UCRRDW9soKSiOisOMyM3TzhQ"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "521034904",
-        "likeCount": "4045207",
+        "viewCount": "521084668",
+        "likeCount": "4045383",
         "favoriteCount": "0",
-        "commentCount": "103976"
+        "commentCount": "103983"
     }
 }
