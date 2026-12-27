@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "VUjdiDeJ0xg"
         },
-        "videoOwnerChannelTitle": "TaioCruzVEVO",
+        "videoOwnerChannelTitle": "Taio Cruz",
         "videoOwnerChannelId": "UC24cEEOOAANlu35I1VvBApg"
     },
     "contentDetails": {
@@ -310,8 +310,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "222058355",
-        "likeCount": "883222",
+        "viewCount": "222062853",
+        "likeCount": "883245",
         "favoriteCount": "0",
         "commentCount": "58187"
     }

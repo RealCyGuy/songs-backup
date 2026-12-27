@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "PAzH-YAlFYc"
         },
-        "videoOwnerChannelTitle": "DNCEVEVO",
+        "videoOwnerChannelTitle": "DNCE",
         "videoOwnerChannelId": "UCEQ8hxWHFmfJVXibt3veDgQ"
     },
     "contentDetails": {
@@ -310,8 +310,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "241704311",
-        "likeCount": "1249486",
+        "viewCount": "241717944",
+        "likeCount": "1249517",
         "favoriteCount": "0",
         "commentCount": "24556"
     }

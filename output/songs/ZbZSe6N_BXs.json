@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "ZbZSe6N_BXs"
         },
-        "videoOwnerChannelTitle": "PharrellWilliamsVEVO",
+        "videoOwnerChannelTitle": "Pharrell Williams",
         "videoOwnerChannelId": "UCtQMmwBJGvINGU0lZ_GrZKQ"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1601859521",
-        "likeCount": "10236435",
+        "viewCount": "1601936068",
+        "likeCount": "10236683",
         "favoriteCount": "0",
-        "commentCount": "278032"
+        "commentCount": "277966"
     }
 }

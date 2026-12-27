@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "3WpdCZC9q6w"
         },
-        "videoOwnerChannelTitle": "beabadoobeeVEVO",
+        "videoOwnerChannelTitle": "beabadoobee",
         "videoOwnerChannelId": "UCBJn8qy6bI82Oh34kzHViPQ"
     },
     "contentDetails": {
@@ -57,9 +57,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "25724246",
-        "likeCount": "393413",
+        "viewCount": "25730815",
+        "likeCount": "393454",
         "favoriteCount": "0",
-        "commentCount": "3411"
+        "commentCount": "3412"
     }
 }

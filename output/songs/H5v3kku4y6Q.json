@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "H5v3kku4y6Q"
         },
-        "videoOwnerChannelTitle": "HarryStylesVEVO",
+        "videoOwnerChannelTitle": "Harry Styles",
         "videoOwnerChannelId": "UCbOCbp5gXL8jigIBZLqMPrw"
     },
     "contentDetails": {
@@ -309,9 +309,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1049222745",
-        "likeCount": "9440573",
+        "viewCount": "1049365763",
+        "likeCount": "9440928",
         "favoriteCount": "0",
-        "commentCount": "230946"
+        "commentCount": "230944"
     }
 }

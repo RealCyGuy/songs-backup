@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "h1mpculkegY"
         },
-        "videoOwnerChannelTitle": "ChainsmokersVEVO",
+        "videoOwnerChannelTitle": "The Chainsmokers",
         "videoOwnerChannelId": "UCRzzwLpLiUNIs6YOPe33eMg"
     },
     "contentDetails": {
@@ -309,7 +309,7 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1853609",
+        "viewCount": "1853685",
         "likeCount": "27072",
         "favoriteCount": "0",
         "commentCount": "633"

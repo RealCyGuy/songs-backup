@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "bESGLojNYSo"
         },
-        "videoOwnerChannelTitle": "LadyGagaVEVO",
+        "videoOwnerChannelTitle": "Lady Gaga",
         "videoOwnerChannelId": "UC07Kxew-cMIaykMOkzqHtBQ"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1865940427",
-        "likeCount": "9111721",
+        "viewCount": "1866120774",
+        "likeCount": "9112109",
         "favoriteCount": "0",
-        "commentCount": "344142"
+        "commentCount": "344155"
     }
 }

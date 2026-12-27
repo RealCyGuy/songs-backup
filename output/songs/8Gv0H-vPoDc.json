@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "8Gv0H-vPoDc"
         },
-        "videoOwnerChannelTitle": "alyankovicVEVO",
+        "videoOwnerChannelTitle": "alyankovic",
         "videoOwnerChannelId": "UCshnCkfV7U6DqR4IHbQbI7Q"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "67066744",
-        "likeCount": "671965",
+        "viewCount": "67068776",
+        "likeCount": "671983",
         "favoriteCount": "0",
-        "commentCount": "49299"
+        "commentCount": "49301"
     }
 }

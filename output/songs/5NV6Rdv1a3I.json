@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "5NV6Rdv1a3I"
         },
-        "videoOwnerChannelTitle": "DaftPunkVEVO",
+        "videoOwnerChannelTitle": "Daft Punk",
         "videoOwnerChannelId": "UCKHFvArwRwQU2VbRjMpaVGw"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "890522507",
-        "likeCount": "5486102",
+        "viewCount": "890542960",
+        "likeCount": "5486170",
         "favoriteCount": "0",
-        "commentCount": "210980"
+        "commentCount": "210974"
     }
 }

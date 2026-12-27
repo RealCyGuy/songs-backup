@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "AByfaYcOm4A"
         },
-        "videoOwnerChannelTitle": "DemiLovatoVEVO",
+        "videoOwnerChannelTitle": "Demi Lovato",
         "videoOwnerChannelId": "UCnyB9MYKRkSFK3IIB32CoVw"
     },
     "contentDetails": {
@@ -308,9 +308,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "925239761",
-        "likeCount": "6706477",
+        "viewCount": "925278423",
+        "likeCount": "6706590",
         "favoriteCount": "0",
-        "commentCount": "359920"
+        "commentCount": "359917"
     }
 }

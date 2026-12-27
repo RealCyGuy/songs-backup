@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "Gs069dndIYk"
         },
-        "videoOwnerChannelTitle": "EarthWindandFireVEVO",
+        "videoOwnerChannelTitle": "Earth Wind & Fire",
         "videoOwnerChannelId": "UC72IXi6wx33LdltVkdwtLpw"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "922113485",
-        "likeCount": "6187316",
+        "viewCount": "922158760",
+        "likeCount": "6187445",
         "favoriteCount": "0",
-        "commentCount": "394632"
+        "commentCount": "394631"
     }
 }
