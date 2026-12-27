@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "j5-yKhDd64s"
         },
-        "videoOwnerChannelTitle": "EminemMusic",
+        "videoOwnerChannelTitle": "EminemVEVO",
         "videoOwnerChannelId": "UC20vb-R_px4CguHzzBPhoyQ"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "2153688223",
-        "likeCount": "13319831",
+        "viewCount": "2153753603",
+        "likeCount": "13319770",
         "favoriteCount": "0",
-        "commentCount": "922523"
+        "commentCount": "922525"
     }
 }

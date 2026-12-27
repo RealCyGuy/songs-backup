@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "tQ0yjYUFKAE"
         },
-        "videoOwnerChannelTitle": "Justin Bieber",
+        "videoOwnerChannelTitle": "JustinBieberVEVO",
         "videoOwnerChannelId": "UCHkj014U2CQ2Nv0UZeYpE_A"
     },
     "contentDetails": {
@@ -307,9 +307,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "910949144",
-        "likeCount": "8645720",
+        "viewCount": "911000856",
+        "likeCount": "8645746",
         "favoriteCount": "0",
-        "commentCount": "240126"
+        "commentCount": "240125"
     }
 }

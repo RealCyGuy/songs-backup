@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "mNEUkkoUoIA"
         },
-        "videoOwnerChannelTitle": "OneRepublic",
+        "videoOwnerChannelTitle": "OneRepublicVEVO",
         "videoOwnerChannelId": "UCQ5kHOKpF3-1_UCKaqXARRg"
     },
     "contentDetails": {
@@ -305,9 +305,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "520255720",
-        "likeCount": "3115383",
+        "viewCount": "520293121",
+        "likeCount": "3115415",
         "favoriteCount": "0",
-        "commentCount": "36329"
+        "commentCount": "36330"
     }
 }

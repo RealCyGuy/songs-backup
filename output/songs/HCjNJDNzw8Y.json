@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "HCjNJDNzw8Y"
         },
-        "videoOwnerChannelTitle": "Camila Cabello",
+        "videoOwnerChannelTitle": "CamilaCabelloVEVO",
         "videoOwnerChannelId": "UCk0wwaFCIkxwSfi6gpRqQUw"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "2092114360",
-        "likeCount": "11118368",
+        "viewCount": "2092133733",
+        "likeCount": "11118340",
         "favoriteCount": "0",
-        "commentCount": "435837"
+        "commentCount": "435841"
     }
 }

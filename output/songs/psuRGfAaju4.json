@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "psuRGfAaju4"
         },
-        "videoOwnerChannelTitle": "Owl City",
+        "videoOwnerChannelTitle": "OwlCityVEVO",
         "videoOwnerChannelId": "UCV-UW3I3mXakSoqV8SpF1sg"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "650854321",
-        "likeCount": "5582633",
+        "viewCount": "650879701",
+        "likeCount": "5582701",
         "favoriteCount": "0",
-        "commentCount": "430058"
+        "commentCount": "430063"
     }
 }
