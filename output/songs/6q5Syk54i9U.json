@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "6q5Syk54i9U"
         },
-        "videoOwnerChannelTitle": "\u6734\u6811 - Topic",
+        "videoOwnerChannelTitle": "PuShu - Topic",
         "videoOwnerChannelId": "UCPisO2j3xd_R1sITJeRLNvA"
     },
     "contentDetails": {
@@ -309,8 +309,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "32618889",
-        "likeCount": "84311",
+        "viewCount": "32622014",
+        "likeCount": "84326",
         "favoriteCount": "0",
         "commentCount": "184"
     }
