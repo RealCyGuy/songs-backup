@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "4fndeDfaWCg"
         },
-        "videoOwnerChannelTitle": "BackstreetBoysVEVO",
+        "videoOwnerChannelTitle": "Backstreet Boys",
         "videoOwnerChannelId": "UCUFdeo1oLLH_QPlaQfZrqbg"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1861743864",
-        "likeCount": "9058813",
+        "viewCount": "1861850689",
+        "likeCount": "9059072",
         "favoriteCount": "0",
-        "commentCount": "336089"
+        "commentCount": "336095"
     }
 }

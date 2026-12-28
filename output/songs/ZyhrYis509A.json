@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "ZyhrYis509A"
         },
-        "videoOwnerChannelTitle": "AquaVEVO",
+        "videoOwnerChannelTitle": "Aqua",
         "videoOwnerChannelId": "UCCiijV9YJmUtKSXOcxMqc_g"
     },
     "contentDetails": {
@@ -310,8 +310,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "1759579220",
-        "likeCount": "9522097",
+        "viewCount": "1759613730",
+        "likeCount": "9522200",
         "favoriteCount": "0",
         "commentCount": "446436"
     }

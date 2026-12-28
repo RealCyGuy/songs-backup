@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "5y_KJAg8bHI"
         },
-        "videoOwnerChannelTitle": "AviciiOfficialVEVO",
+        "videoOwnerChannelTitle": "Avicii",
         "videoOwnerChannelId": "UC1SqP7_RfOC9Jf9L_GRHANg"
     },
     "contentDetails": {
@@ -310,8 +310,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "562858413",
-        "likeCount": "2927814",
+        "viewCount": "562868021",
+        "likeCount": "2927838",
         "favoriteCount": "0",
         "commentCount": "124418"
     }

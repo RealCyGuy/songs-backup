@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "jJPMnTXl63E"
         },
-        "videoOwnerChannelTitle": "PowfuVEVO",
+        "videoOwnerChannelTitle": "Powfu",
         "videoOwnerChannelId": "UC3V9WaOQ7RdHPRsEQ9gZvDA"
     },
     "contentDetails": {
@@ -310,9 +310,9 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "910823112",
-        "likeCount": "10989049",
+        "viewCount": "910858206",
+        "likeCount": "10989209",
         "favoriteCount": "0",
-        "commentCount": "274501"
+        "commentCount": "274505"
     }
 }
