@@ -39,7 +39,7 @@
             "kind": "youtube#video",
             "videoId": "qtuX4cHk-vE"
         },
-        "videoOwnerChannelTitle": "MIMI / \u3088\u308b\u3064\u3080\u304e",
+        "videoOwnerChannelTitle": "MIMI / \u3088\u308b\u3064\u3080\u304e Official",
         "videoOwnerChannelId": "UCam3IAA-nyfxRL8_wDQ35VA"
     },
     "contentDetails": {
@@ -57,8 +57,8 @@
         "privacyStatus": "public"
     },
     "statistics": {
-        "viewCount": "14657129",
-        "likeCount": "202610",
+        "viewCount": "14657702",
+        "likeCount": "202616",
         "favoriteCount": "0",
         "commentCount": "3154"
     }
